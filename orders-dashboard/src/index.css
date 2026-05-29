@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* ─── Custom scrollbar ─── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #e4e4e7 transparent;
+}
+*::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: #e4e4e7;
+  border-radius: 99px;
+}
+
+/* ─── Base resets ─── */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fafafa;
+  color: #18181b;
+}
+
+/* ─── Focus ring global override for mouse users ─── */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ─── Date input cross-browser tweaks ─── */
+input[type='date']::-webkit-calendar-picker-indicator {
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+/* ─── Select arrow tweak ─── */
+select {
+  appearance: auto;
+}
